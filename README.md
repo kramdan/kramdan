@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://api.boot.dev/v1/users/public/07d22146-6687-4c6b-aebf-ee0ce041bcd1/thumbnail" >
+</p>
 
 <!--
 **Daniel-J-Kramer/Daniel-J-Kramer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
