@@ -1,6 +1,6 @@
 <p>Hi! Welcome to my Github profile!😃</p>
 <p align="left">
-  <p style="font-size: 20;">Entered into the tech world from IT, continuing to do so via programming. Been absolutely loving the journey and learning Python, Go, Typescript (and Java Script), and all the unique features and libraries they have to offer.</p><img src="https://api.boot.dev/v1/users/public/07d22146-6687-4c6b-aebf-ee0ce041bcd1/thumbnail" >
+  <font size="20">Entered into the tech world from IT, continuing to do so via programming. Been absolutely loving the journey and learning Python, Go, Typescript (and Java Script), and all the unique features and libraries they have to offer.</font><img src="https://api.boot.dev/v1/users/public/07d22146-6687-4c6b-aebf-ee0ce041bcd1/thumbnail" >
 </p>
 
 <!--
