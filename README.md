@@ -1,7 +1,8 @@
 ## Hi! Welcome to my Github profile!😃
 ### Entered into the tech world from IT, continuing to do so via programming. Been absolutely loving the journey and learning Python, Go, Typescript (and Java Script, naturally), and all the unique features and libraries they have to offer.
 <p align="left">
-  <img src="https://api.boot.dev/v1/users/public/07d22146-6687-4c6b-aebf-ee0ce041bcd1/thumbnail" width="350" alt="Boot.dev Profile Tracker"> <img [![Boot.dev Backend Developer Path (TypeScript) certificate](https://api.boot.dev/v1/static/certificate/17d557eb-f63c-45a4-9618-9bc6ff47a83c)](https://www.boot.dev/certificates/17d557eb-f63c-45a4-9618-9bc6ff47a83c)>
+  <img src="https://api.boot.dev/v1/users/public/07d22146-6687-4c6b-aebf-ee0ce041bcd1/thumbnail" width="350" alt="Boot.dev Profile Tracker"> 
+  [![Boot.dev Backend Developer Path (TypeScript) certificate](https://api.boot.dev/v1/static/certificate/17d557eb-f63c-45a4-9618-9bc6ff47a83c)](https://www.boot.dev/certificates/17d557eb-f63c-45a4-9618-9bc6ff47a83c)
 </p>
 
 <!--
