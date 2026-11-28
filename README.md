@@ -3,6 +3,7 @@
 <p align="left">
   <img src="https://api.boot.dev/v1/users/public/07d22146-6687-4c6b-aebf-ee0ce041bcd1/thumbnail" width="350" alt="Boot.dev Profile Tracker"> 
   [![Boot.dev Backend Developer Path (TypeScript) certificate](https://api.boot.dev/v1/static/certificate/17d557eb-f63c-45a4-9618-9bc6ff47a83c)](https://www.boot.dev/certificates/17d557eb-f63c-45a4-9618-9bc6ff47a83c)
+  <img src="https://api.boot.dev/v1/static/certificate/17d557eb-f63c-45a4-9618-9bc6ff47a83c" width="350" alt"Boot.dev Backend Developer Path (TypeScript) certificate">
 </p>
 
 <!--
